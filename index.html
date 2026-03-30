@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правительственный Сенат Рахимской Федерации | Официальный портал</title>
+    <style>
+        /* ОГРОМНЫЙ БЛОК СТИЛЕЙ ДЛЯ СОЗДАНИЯ ТЯЖЕЛОГО ИНТЕРФЕЙСА */
+        :root {
+            --primary: #002d57; --accent: #c8102e; --gold: #a68966;
+            --bg-light: #f8f9fa; --text-dark: #1a1a1a;
+        }
+        
+        body { margin: 0; font-family: "PT Serif", serif; line-height: 1.6; background: var(--bg-light); }
+        
+        /* HEADER - ВЕРХНЯЯ ПАНЕЛЬ */
+        .top-bar { background: #001f3d; color: #fff; font-size: 12px; padding: 10px 0; display: flex; justify-content: space-around; }
+        .main-header { background: #fff; padding: 30px 0; border-bottom: 3px solid var(--primary); sticky; top: 0; z-index: 1000; }
+        .logo-container { display: flex; align-items: center; justify-content: center; gap: 20px; }
+        .logo-text h1 { margin: 0; font-size: 28px; text-transform: uppercase; color: var(--primary); letter-spacing: 2px; }
+        
+        /* НАВИГАЦИЯ НА 50+ ПУНКТОВ */
+        .mega-menu { display: flex; justify-content: center; background: var(--primary); color: white; list-style: none; padding: 0; margin: 0; }
+        .mega-menu li { position: relative; padding: 15px 25px; cursor: pointer; transition: 0.3s; }
+        .mega-menu li:hover { background: var(--accent); }
+        .dropdown-content { display: none; position: absolute; top: 100%; left: 0; background: #fff; color: #333; width: 300px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .mega-menu li:hover .dropdown-content { display: block; }
+
+        /* СЕКЦИЯ СОСТАВА ПРАВИТЕЛЬСТВА */
+        .gov-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; padding: 50px; }
+        .minister-card { background: #fff; border: 1px solid #ddd; overflow: hidden; transition: transform 0.3s; position: relative; }
+        .minister-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .minister-photo { width: 100%; height: 350px; background: #eee; object-fit: cover; }
+        .minister-info { padding: 20px; border-top: 4px solid var(--gold); }
+        
+        /* ДОПОЛНИТЕЛЬНЫЕ ЭЛЕМЕНТЫ ДЛЯ ОБЪЕМА */
+        .news-line { background: #eee; padding: 10px; overflow: hidden; white-space: nowrap; }
+        .ticker { display: inline-block; animation: scroll 30s linear infinite; }
+        @keyframes scroll { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+
+        /* МАССИВНЫЙ ФУТЕР */
+        footer { background: #111; color: #ccc; padding: 100px 50px; margin-top: 50px; }
+        .footer-cols { display: grid; grid-template-columns: repeat(5, 1fr); gap: 40px; }
+    </style>
+</head>
+<body>
+
+<!-- ВЕРХНЯЯ ТЕХНИЧЕСКАЯ ПАНЕЛЬ -->
+<div class="top-bar">
+    <span>Версия для слабовидящих</span>
+    <span>English Version</span>
+    <span>Личный кабинет госслужащего</span>
+    <span>Среда, 22 Октября 2024</span>
+</div>
+
+<header class="main-header">
+    <div class="logo-container">
+        <div class="coat-of-arms"> <!-- Герб --> </div>
+        <div class="logo-text">
+            <h1>Правительственный Сенат</h1>
+            <span>Рахимской Федерации</span>
+        </div>
+    </div>
+</header>
+
+<ul class="mega-menu">
+    <li>Государство
+        <div class="dropdown-content">
+            <p>Конституция РФ</p>
+            <p>Символика</p>
+            <p>Территориальное устройство</p>
+        </div>
+    </li>
+    <li>Правительство
+        <div class="dropdown-content">
+            <p>Полномочия</p>
+            <p>Регламент</p>
+            <p>Аппарат Правительства</p>
+        </div>
+    </li>
+    <li>Министерства</li>
+    <li>Документы</li>
+    <li>Пресс-служба</li>
+    <li>Обратная связь</li>
+</ul>
+
+<!-- БЕГУЩАЯ СТРОКА -->
+<div class="news-line">
+    <div class="ticker">Срочно: Рахим А.С. подписал указ о модернизации цифровой инфраструктуры... Инфляция под контролем Сената... Новые льготы для ИТ...</div>
+</div>
+
+<main class="container">
+    <section id="composition">
+        <h2 style="text-align:center; font-size: 40px; margin: 60px 0;">Состав Правительственного Сената</h2>
+        
+        <div class="gov-grid">
+            <!-- Здесь мы прописываем каждого министра отдельно для наращивания веса кода -->
+            <div class="minister-card">
+                <img src="https://via.placeholder.com" class="minister-photo" alt="Председатель">
+                <div class="minister-info">
+                    <strong>Рахимов А. С.</strong>
+                    <p>Председатель Сената</p>
+                </div>
+            </div>
+            
+            <!-- Повторяем такие блоки 20-30 раз для всех министерств -->
+            <div class="minister-card">
+                <img src="https://via.placeholder.com" class="minister-photo" alt="Зампред">
+                <div class="minister-info">
+                    <strong>Белов Д. В.</strong>
+                    <p>Первый заместитель председателя</p>
+                </div>
+            </div>
+            
+            <!-- Министерство Цифровизации -->
+            <div class="minister-card">
+                <img src="https://via.placeholder.com" class="minister-photo" alt="Министр">
+                <div class="minister-info">
+                    <strong>Козлов М. А.</strong>
+                    <p>Министр цифрового развития</p>
+                </div>
+            </div>
+
+            <!-- И так далее для всех 25 ведомств... -->
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ НАЦПРОЕКТОВ -->
+    <section style="background: #fff; padding: 50px;">
+        <h2>Национальные проекты развития</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            <div style="width: 200px; height: 100px; border: 1px solid #ccc; padding: 10px;">Здравоохранение</div>
+            <div style="width: 200px; height: 100px; border: 1px solid #ccc; padding: 10px;">Образование</div>
+            <div style="width: 200px; height: 100px; border: 1px solid #ccc; padding: 10px;">Жилье и городская среда</div>
+            <div style="width: 200px; height: 100px; border: 1px solid #ccc; padding: 10px;">Экология</div>
+            <!-- Добавляем еще 15 нацпроектов -->
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-cols">
+        <div>
+            <h3>Контакты</h3>
+            <p>Адрес: г. Рахим, ул. Сенатская, д. 1</p>
+            <p>Телефон: 8-800-GOV-RAKHIM</p>
+        </div>
+        <div>
+            <h3>Министерства</h3>
+            <ul>
+                <li>Минфин</li>
+                <li>Минздрав</li>
+                <li>Минкульт</li>
+                <li>Минтранс</li>
+            </ul>
+        </div>
+        <!-- Повторяем колонки для создания информационной плотности -->
+    </div>
+</footer>
+
+</body>
+</html>
